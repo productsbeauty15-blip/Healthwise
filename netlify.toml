@@ -1,4 +1,4 @@
 [build]
   publish="."
-  command=""
+  command="sed -i 's/HealthWise India/HealthNest India/g' app.js"
   functions="netlify/functions"
